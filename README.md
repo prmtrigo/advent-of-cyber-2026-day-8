@@ -27,7 +27,7 @@ gobuster dir -u [http://10.67.137.186](http://10.67.137.186) -w /usr/share/wordl
 * Discovered `/config.env` returning `Status: 200` and accessed `http://10.67.137.186/config.env` directly in the browser to read its plain-text environment variables (`CMS_USERNAME` and `CMS_PASSWORD`).
 
 ### Step 3: Accessing the Admin Panel
-Returned to the `/admin` login page, authenticated using the `admin` account and the password retrieved from `config.env`, and accessed the admin dashboard to retrieve the challenge flag.
+Returned to the `/admin` login page, authenticated using the `admin` account and the password retrieved from `config.env`, and accessed the admin dashboard to retrieve the challenge flag (`THM{WEBSITE_HACKED001}`).
 
 ---
 
@@ -38,7 +38,7 @@ Returned to the `/admin` login page, authenticated using the `admin` account and
 | What do we call it when a tool automatically tries thousands of possible folder or file names on a website to find ones the developer didn't link publicly? | `directory brute-forcing` |
 | What is the path of the hidden admin panel that Gobuster discovered? | `/admin` |
 | What is the admin password disclosed in the `config.env` file? | *(Insert password found in `/config.env`)* |
-| What is the flag value after logging in to the admin panel's dashboard? | *(Insert flag shown on the admin dashboard)* |
+| What is the flag value after logging in to the admin panel's dashboard? | `THM{WEBSITE_HACKED001}` |
 
 ---
 
